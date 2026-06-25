@@ -1,142 +1,79 @@
-abyss
-actually
-additionally
-although
-also
-and
-arguably
-as a professional
-as a result
-as well as
-astonishing
-at
-because
-basically
-boost
-bustling
-can
-certainly
-colon
-consequently
-could
-craft
-crafting
-crucial
-cutting-edge
-dance
-delve
-delve into
-despite
-discover
-disruptive
-dive deep
-dive into
-due to
-elevate
-embark
-emphasise
-emphasize
-enigma
-ensure
-essential
-esteemed
-even if
-even though
-ever-evolving
-exciting
-fancy
-fellow
-firstly
-foster
-furthermore
-game changer
-game-changer
-generally
-given that
-glimpse into
-gossamer
-groundbreaking
-harness
-hence
-however
-hustle and bustle
-illuminate
-imagine
-in a world where
-in conclusion
-in contrast
-in order to
-in summary
-in the world of
-in today's digital era
-inquiries
-intricate
-it
-it's essential to
-it's important to note
-it's worth noting that
-just
-keen
-labyrinth
-labyrinthine
-landscape
-literally
-maybe
-metamorphosis
-metropolis
-moist
-moreover
-my friend
-navigating
-nestled
-nonetheless
-not alone
-notably
-on the other hand
-opened up
-pivotal
-powerful
-probably
-promptly
-puzzling
-realm
-really
-remainder
-remains to be seen
-remember that
-remnant
-reverberate
-revolutionize
-shed light
-significant
-similarly
-skyrocket
-skyrocketing
-sights unseen
-sounds unheard
-specifically
-stark
-subsequently
-sympathy
-take a dive into
-tapestry
-testament
-that
-there are a few considerations
-therefore
-thus
-to consider
-to put it simply
-to summarize
-ultimately
-uncover
-unless
-unveil
-utilize
-utilizing
-vibrant
-vital
-whispering
-while
-you could consider
-you may want to
+Jargon, Metaphors & AI Tropes
+- [ ] **Abyss** ➔ *Void, empty space, hole*
+- [ ] **Bustling / Hustle and bustle** ➔ *Busy, crowded, active*
+- [ ] **Craft / Crafting** ➔ *Make, build, write, create*
+- [ ] **Dance** (e.g., "a delicate dance") ➔ *Balance, interaction, relationship*
+- [ ] **Delve / Delve into** ➔ *Look into, explore, study, talk about*
+- [ ] **Discover / Uncover / Unveil** ➔ *Find, show, reveal, open*
+- [ ] **Dive deep / Dive into / Take a dive into** ➔ *Explain, look at, analyze*
+- [ ] **Elevate / Boost** ➔ *Raise, improve, increase*
+- [ ] **Embark** ➔ *Start, begin, try*
+- [ ] **Enigma / Puzzling** ➔ *Mystery, puzzle, unknown*
+- [ ] **Ever-evolving / Landscape** ➔ *Changing, market, industry, area*
+- [ ] **Foster** ➔ *Encourage, build, help*
+- [ ] **Glimpse into** ➔ *Look at, preview*
+- [ ] **Gossamer** ➔ *Thin, light, delicate*
+- [ ] **Harness** (e.g., "harness power") ➔ *Use, control*
+- [ ] **Illuminate / Shed light** ➔ *Explain, show, clear up*
+- [ ] **Inquiries** ➔ *Questions*
+- [ ] **Intricate / Labyrinth / Labyrinthine** ➔ *Complex, tangled, detailed, maze*
+- [ ] **Metamorphosis** ➔ *Change, transformation*
+- [ ] **Metropolis** ➔ *City*
+- [ ] **Navigating** (e.g., "navigating challenges") ➔ *Dealing with, handling, solving*
+- [ ] **Nestled** ➔ *Located, sitting in, inside*
+- [ ] **Realm / In the world of** ➔ *In, field, area, industry*
+- [ ] **Remainder** ➔ *Rest, what is left*
+- [ ] **Remnant** ➔ *Piece, leftover, scrap*
+- [ ] **Reverberate** ➔ *Echo, impact, spread*
+- [ ] **Sights unseen / Sounds unheard** ➔ *(Avoid entirely; state exactly what was seen/heard)*
+- [ ] **Skyrocket / Skyrocketing** ➔ *Rise sharply, jump, surge*
+- [ ] **Tapestry** ➔ *Mix, variety, collection, history*
+- [ ] **Testament** ➔ *Proof of, sign of*
+- [ ] **Utilize / Utilizing** ➔ *Use, using*
+- [ ] **Vibrant** ➔ *Lively, bright, active*
+- [ ] **Whispering** (metaphorical) ➔ *Hinting, suggesting*
+
+2. Overhyped Adjectives & Buzzwords
+- [ ] **Astonishing** ➔ *Surprising, amazing*
+- [ ] **Crucial / Essential / Vital / Pivotal** ➔ *Key, needed, main, important*
+- [ ] **Cutting-edge / Groundbreaking / Revolutionary / Disruptive** ➔ *New, modern, latest*
+- [ ] **Esteemed** ➔ *Respected, well-known*
+- [ ] **Exciting / Powerful / Fancy** ➔ *(Drop the hype; let the facts prove it)*
+- [ ] **Game changer / Game-changer** ➔ *Important factor, major shift*
+- [ ] **Significant / Stark** ➔ *Big, clear, noticeable*
+
+3. Rigid & Academic Transitions
+- [ ] **Additionally / Also / And / As well as** ➔ *(Overused together. Use sparingly, or start a new sentence)*
+- [ ] **Although / Even if / Even though / Despite / While** ➔ *But, still, though*
+- [ ] **As a result / Consequently / Hence / Therefore / Thus / Subsequently** ➔ *So, next, then*
+- [ ] **Firstly** ➔ *First*
+- [ ] **Furthermore / Moreover** ➔ *Plus, also, besides*
+- [ ] **In conclusion / In summary / To summarize / Ultimately** ➔ *Finally, lastly, in short*
+- [ ] **In contrast / On the other hand** ➔ *But, however*
+- [ ] **In order to** ➔ *To*
+- [ ] **Nonetheless** ➔ *Still, even so*
+- [ ] **Similarly** ➔ *Likewise, also*
+- [ ] **Specifically** ➔ *To be exact, layout the details*
+
+4. Hedging, Fake Empathy & Fillers
+- [ ] **Actually / Basically / Just / Literally / Really** ➔ *(Delete completely. They weaken sentences)*
+- [ ] **Arguably / Generally / Maybe / Probably** ➔ *(State your point directly without guessing)*
+- [ ] **As a professional** ➔ *(Avoid pulling fake authority; let your data speak)*
+- [ ] **Ensure** ➔ *Make sure, guarantee*
+- [ ] **Fellow / My friend** ➔ *(Avoid these fake conversational greetings)*
+- [ ] **Imagine** ➔ *(Avoid forcing the reader into a hypothetical scenario)*
+- [ ] **It's essential to / It's important to note / It's worth noting that** ➔ *(Delete and state the fact)*
+- [ ] **Remains to be seen / There are a few considerations** ➔ *(Be specific about what is unknown)*
+- [ ] **Remember that** ➔ *(State the fact directly)*
+- [ ] **To put it simply** ➔ *(Just say it simply from the start)*
+- [ ] **You could consider / You may want to** ➔ *Consider... / Try...*
+
+5. Formulaic Cliches & Grammar Quirks
+- [ ] **In a world where / In today's digital era** ➔ *Today, currently, now*
+- [ ] **Not alone / Notably** ➔ *(State who else is involved directly)*
+- [ ] **Opened up** ➔ *Opened, created, allowed*
+- [ ] **Promptly** ➔ *Quickly, fast, now*
+- [ ] **Sympathy** ➔ *(Do not prompt an AI to mimic emotional sympathy)*
+- [ ] **Colon overuse** ➔ *(AI relies on lists separated by colons. Use standard paragraphs instead)*
+- [ ] **Moist** ➔ *(Often stands out as a universally disliked style choice in automated text)*
+- [ ] **Can / Could / At / Because / It / That** ➔ *(Watch out for severe overuse of these simple filler links to pad sentences)*
